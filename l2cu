@@ -2361,7 +2361,7 @@ then
 
 			list_positions=(1)
 			shading="flat"
-			width_line=2
+			width_line=1
 		;;
 	esac
 
