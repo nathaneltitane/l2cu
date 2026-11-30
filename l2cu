@@ -2408,7 +2408,7 @@ then
 				flat|overlay|social|thumbnail)
 					if [ -f "${name_model}-${list_views[1]}.${extension_export}" ]
 					then
-						mv											\
+						mv															\
 							"${name_model}-${list_views[1]}.${extension_export}"	\
 							"${option_render}.${extension_export}"
 					fi
