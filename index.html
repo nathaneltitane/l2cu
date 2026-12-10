@@ -48,7 +48,7 @@
 					"description": "L²CU is the LDraw Linux command line utility: it renders, exports, documents and bulk edits LDraw / LEGO® models from the command line, with StudWorx.",
 					"applicationCategory": "DesignApplication",
 					"operatingSystem": "Linux",
-					"softwareVersion": "2026-10-31",
+					"softwareVersion": "2026-12-10",
 					"license": "https://www.gnu.org/licenses/gpl-3.0.html",
 					"downloadUrl": "https://github.com/nathaneltitane/l2cu",
 					"image": "https://l2cu.app/resources/social/social.png",
@@ -167,21 +167,21 @@ Options:
                       social       Render image using view preset 1 with edges at 1200 x 600 pixels.
                       thumbnail    Render image using view preset 1 with edges at 512 x 512 pixels.
 
-                      0            Render image using view preset 0. [ latitude // 30 ] [ longitude // 0 ]
-                      1            Render image using view preset 1. [ latitude // 30 ] [ longitude // 45 ]
-                      2            Render image using view preset 2. [ latitude // 30 ] [ longitude // 90 ]
-                      3            Render image using view preset 3. [ latitude // 30 ] [ longitude // 135 ]
-                      4            Render image using view preset 4. [ latitude // 30 ] [ longitude // 180 ]
-                      5            Render image using view preset 5. [ latitude // 30 ] [ longitude // 225 ]
-                      6            Render image using view preset 6. [ latitude // 30 ] [ longitude // 270 ]
-                      7            Render image using view preset 7. [ latitude // 30 ] [ longitude // 315 ]
+                      0            Render image using view preset 0. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}0 ]
+                      1            Render image using view preset 1. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}45 ]
+                      2            Render image using view preset 2. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}90 ]
+                      3            Render image using view preset 3. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}135 ]
+                      4            Render image using view preset 4. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}180 ]
+                      5            Render image using view preset 5. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}225 ]
+                      6            Render image using view preset 6. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}270 ]
+                      7            Render image using view preset 7. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}315 ]
 
 -i, --instructions    Generate model [i]nstruction file.
 
                       Generate the full instructions document. [ pdf ]
 
                       pieces     Display and generate pieces count file.
-                      samples    Generate instructions sample preview files. [ png ] [ count // 6 ]
+                      samples    Generate instructions sample preview files. [ png ] [ count${marker_spc}${marker_hnt}${marker_spc}6 ]
 
 -m, --modify          Run model file [m]odification using the following parameters:
 
@@ -207,7 +207,7 @@ Options:
 
 -h, --help            Show [h]elp and usage information.
 
-'l2cu'           [ Version // 2026-10-31 ]</pre></div>
+'l2cu'           [ Version${marker_spc}${marker_hnt}${marker_spc}2026-12-10 ]</pre></div>
 
 			<div class="landing-head">
 				<h1 class="landing-title">L²CU</h1>
@@ -651,13 +651,13 @@ bash l2cu --file mpd --modify lint --overwrite --directory ~/models</code></pre>
 				<div class="option">
 					<code class="option-code">-r, --render</code>
 					<p class="option-paragraph">Run model file <span class="marker">r</span>endering using the following parameters:</p>
-					<ul class="values value-list"><li class="value-item"><code class="value-code">full</code> <a class="section-link" href="#render">Render</a> series of images using view presets 0 to 7. <span class="tag default">Default</span></li><li class="value-item"><code class="value-code">flat</code> Render image using view preset 1 without edges or shading.</li><li class="value-item"><code class="value-code">wireframe</code> Render image using view preset 1 without faces or shading.</li><li class="value-item"><code class="value-code">overlay</code> Render image using view preset 1 with heavy edges.</li><li class="value-item"><code class="value-code">social</code> Render image using view preset 1 with edges at 1200 x 600 pixels.</li><li class="value-item"><code class="value-code">thumbnail</code> Render image using view preset 1 with edges at 512 x 512 pixels.</li><li class="value-item"><code class="value-code">0</code> Render image using view preset 0. <span class="tag">latitude // 30</span> <span class="tag">longitude // 0</span></li><li class="value-item"><code class="value-code">1</code> Render image using view preset 1. <span class="tag">latitude // 30</span> <span class="tag">longitude // 45</span></li><li class="value-item"><code class="value-code">2</code> Render image using view preset 2. <span class="tag">latitude // 30</span> <span class="tag">longitude // 90</span></li><li class="value-item"><code class="value-code">3</code> Render image using view preset 3. <span class="tag">latitude // 30</span> <span class="tag">longitude // 135</span></li><li class="value-item"><code class="value-code">4</code> Render image using view preset 4. <span class="tag">latitude // 30</span> <span class="tag">longitude // 180</span></li><li class="value-item"><code class="value-code">5</code> Render image using view preset 5. <span class="tag">latitude // 30</span> <span class="tag">longitude // 225</span></li><li class="value-item"><code class="value-code">6</code> Render image using view preset 6. <span class="tag">latitude // 30</span> <span class="tag">longitude // 270</span></li><li class="value-item"><code class="value-code">7</code> Render image using view preset 7. <span class="tag">latitude // 30</span> <span class="tag">longitude // 315</span></li></ul>
+					<ul class="values value-list"><li class="value-item"><code class="value-code">full</code> <a class="section-link" href="#render">Render</a> series of images using view presets 0 to 7. <span class="tag default">Default</span></li><li class="value-item"><code class="value-code">flat</code> Render image using view preset 1 without edges or shading.</li><li class="value-item"><code class="value-code">wireframe</code> Render image using view preset 1 without faces or shading.</li><li class="value-item"><code class="value-code">overlay</code> Render image using view preset 1 with heavy edges.</li><li class="value-item"><code class="value-code">social</code> Render image using view preset 1 with edges at 1200 x 600 pixels.</li><li class="value-item"><code class="value-code">thumbnail</code> Render image using view preset 1 with edges at 512 x 512 pixels.</li><li class="value-item"><code class="value-code">0</code> Render image using view preset 0. <span class="tag">latitude${marker_spc}${marker_hnt}${marker_spc}30</span> <span class="tag">longitude${marker_spc}${marker_hnt}${marker_spc}0</span></li><li class="value-item"><code class="value-code">1</code> Render image using view preset 1. <span class="tag">latitude${marker_spc}${marker_hnt}${marker_spc}30</span> <span class="tag">longitude${marker_spc}${marker_hnt}${marker_spc}45</span></li><li class="value-item"><code class="value-code">2</code> Render image using view preset 2. <span class="tag">latitude${marker_spc}${marker_hnt}${marker_spc}30</span> <span class="tag">longitude${marker_spc}${marker_hnt}${marker_spc}90</span></li><li class="value-item"><code class="value-code">3</code> Render image using view preset 3. <span class="tag">latitude${marker_spc}${marker_hnt}${marker_spc}30</span> <span class="tag">longitude${marker_spc}${marker_hnt}${marker_spc}135</span></li><li class="value-item"><code class="value-code">4</code> Render image using view preset 4. <span class="tag">latitude${marker_spc}${marker_hnt}${marker_spc}30</span> <span class="tag">longitude${marker_spc}${marker_hnt}${marker_spc}180</span></li><li class="value-item"><code class="value-code">5</code> Render image using view preset 5. <span class="tag">latitude${marker_spc}${marker_hnt}${marker_spc}30</span> <span class="tag">longitude${marker_spc}${marker_hnt}${marker_spc}225</span></li><li class="value-item"><code class="value-code">6</code> Render image using view preset 6. <span class="tag">latitude${marker_spc}${marker_hnt}${marker_spc}30</span> <span class="tag">longitude${marker_spc}${marker_hnt}${marker_spc}270</span></li><li class="value-item"><code class="value-code">7</code> Render image using view preset 7. <span class="tag">latitude${marker_spc}${marker_hnt}${marker_spc}30</span> <span class="tag">longitude${marker_spc}${marker_hnt}${marker_spc}315</span></li></ul>
 				</div>
 
 				<div class="option">
 					<code class="option-code">-i, --instructions</code>
 					<p class="option-paragraph">Generate model <span class="marker">i</span>nstruction file.</p>
-					<ul class="values value-list"><li class="value-item">Generate the full instructions document. <span class="tag">pdf</span></li><li class="value-item"><code class="value-code">pieces</code> Display and generate pieces count file.</li><li class="value-item"><code class="value-code">samples</code> Generate instructions sample preview files. <span class="tag">png</span> <span class="tag">count // 6</span></li></ul>
+					<ul class="values value-list"><li class="value-item">Generate the full instructions document. <span class="tag">pdf</span></li><li class="value-item"><code class="value-code">pieces</code> Display and generate pieces count file.</li><li class="value-item"><code class="value-code">samples</code> Generate instructions sample preview files. <span class="tag">png</span> <span class="tag">count${marker_spc}${marker_hnt}${marker_spc}6</span></li></ul>
 				</div>
 
 				<div class="option">
@@ -713,7 +713,7 @@ bash l2cu --file mpd --modify lint --overwrite --directory ~/models</code></pre>
 			<p class="copyright-paragraph">LEGO® is a trademark of the LEGO® Group, which does not sponsor, authorize or endorse this project.</p>
 			<div class="authorship">
 				<a class="avatar" href="https://nathaneltitane.com" aria-label="N Λ T H Λ N E L"><img class="avatar-image" src="resources/avatar/avatar-bird.png" alt="" width="64" height="64"></a>
-				<p class="authorship-paragraph">Version // 2026-10-31<br class="authorship-break">2026 - <a class="authorship-link" href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a class="authorship-link" href="https://www.linkedin.com/in/nathaneltitane">LinkedIn</a> - <a class="authorship-link" href="https://github.com/nathaneltitane/l2cu/issues">Submit bug reports or feature requests</a></p>
+				<p class="authorship-paragraph">Version // 2026-12-10<br class="authorship-break">2026 - <a class="authorship-link" href="https://github.com/nathaneltitane">N Λ T H Λ N E L</a> - <a class="authorship-link" href="https://www.linkedin.com/in/nathaneltitane">LinkedIn</a> - <a class="authorship-link" href="https://github.com/nathaneltitane/l2cu/issues">Submit bug reports or feature requests</a></p>
 			</div>
 		</div>
 

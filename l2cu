@@ -65,7 +65,7 @@ frobulator.script
 
 # version ──────────────────────────────────────────────────────────────────────
 
-version="2026-10-31"
+version="2026-12-10"
 
 # usage ────────────────────────────────────────────────────────────────────────
 
@@ -244,21 +244,21 @@ do
 			echo -e "                      social       Render image using view preset 1 with edges at 1200 x 600 pixels."
 			echo -e "                      thumbnail    Render image using view preset 1 with edges at 512 x 512 pixels."
 			echo
-			echo -e "                      0            Render image using view preset 0. [ latitude // 30 ] [ longitude // 0 ]"
-			echo -e "                      1            Render image using view preset 1. [ latitude // 30 ] [ longitude // 45 ]"
-			echo -e "                      2            Render image using view preset 2. [ latitude // 30 ] [ longitude // 90 ]"
-			echo -e "                      3            Render image using view preset 3. [ latitude // 30 ] [ longitude // 135 ]"
-			echo -e "                      4            Render image using view preset 4. [ latitude // 30 ] [ longitude // 180 ]"
-			echo -e "                      5            Render image using view preset 5. [ latitude // 30 ] [ longitude // 225 ]"
-			echo -e "                      6            Render image using view preset 6. [ latitude // 30 ] [ longitude // 270 ]"
-			echo -e "                      7            Render image using view preset 7. [ latitude // 30 ] [ longitude // 315 ]"
+			echo -e "                      0            Render image using view preset 0. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}0 ]"
+			echo -e "                      1            Render image using view preset 1. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}45 ]"
+			echo -e "                      2            Render image using view preset 2. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}90 ]"
+			echo -e "                      3            Render image using view preset 3. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}135 ]"
+			echo -e "                      4            Render image using view preset 4. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}180 ]"
+			echo -e "                      5            Render image using view preset 5. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}225 ]"
+			echo -e "                      6            Render image using view preset 6. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}270 ]"
+			echo -e "                      7            Render image using view preset 7. [ latitude${marker_spc}${marker_hnt}${marker_spc}30 ] [ longitude${marker_spc}${marker_hnt}${marker_spc}315 ]"
 			echo
 			echo -e "-i, --instructions    Generate model [i]nstruction file."
 			echo
 			echo -e "                      Generate the full instructions document. [ pdf ]"
 			echo
 			echo -e "                      pieces     Display and generate pieces count file."
-			echo -e "                      samples    Generate instructions sample preview files. [ png ] [ count // 6 ]"
+			echo -e "                      samples    Generate instructions sample preview files. [ png ] [ count${marker_spc}${marker_hnt}${marker_spc}6 ]"
 			echo
 			echo -e "-m, --modify          Run model file [m]odification using the following parameters:"
 			echo
@@ -284,7 +284,7 @@ do
 			echo
 			echo -e "-h, --help            Show [h]elp and usage information."
 			echo
-			echo -e "'${script}'           [ Version // ${version} ]"
+			echo -e "'${script}'           [ Version${marker_spc}${marker_hnt}${marker_spc}${version} ]"
 			echo
 
 			exit
@@ -1012,7 +1012,7 @@ l2cu_export () {
 
 	frobulator.inf "Exporting" "[ ${file_model} ]"
 
-	frobulator.fwd "Output" "[ ${name_export} // ${file_export} ]"
+	frobulator.fwd "Output" "[ ${name_export}${marker_spc}${marker_hnt}${marker_spc}${file_export} ]"
 
 	frobulator.background quiet "generate" -- studworx											\
 		"${flag_export}"		"${file_export}" 	\
@@ -1070,7 +1070,7 @@ l2cu_optimize () {
 
 	frobulator.fwd "Optimizing..."
 
-	frobulator.fwd "Output" "[ ${name_export} // ${file_export_blend} ]"
+	frobulator.fwd "Output" "[ ${name_export}${marker_spc}${marker_hnt}${marker_spc}${file_export_blend} ]"
 
 	frobulator.background quiet "optimize" -- blender									\
 		--background						\
@@ -1112,9 +1112,9 @@ l2cu_export_size () {
 
 	if [ "${size_export}" -le "${threshold_size}" ]
 	then
-		frobulator.scs "File size" "[ ${unit_size} // ${size_export} ]"
+		frobulator.scs "File size" "[ ${unit_size}${marker_spc}${marker_hnt}${marker_spc}${size_export} ]"
 	else
-		frobulator.wrn "File size" "[ ${unit_size} // ${size_export} ]"
+		frobulator.wrn "File size" "[ ${unit_size}${marker_spc}${marker_hnt}${marker_spc}${size_export} ]"
 
 		frobulator.wrn "Model file size is above recommended threshold of ${threshold_size} ${unit_size}!"
 		frobulator.nul "You may experience higher than average loading times."
@@ -1132,7 +1132,7 @@ l2cu_render () {
 
 	frobulator.inf "Rendering" "[ ${name_model} ]"
 
-	frobulator.fwd "Output" "[ view preset ${list_views[index_view]} // ${file_render} ]"
+	frobulator.fwd "Output" "[ view preset ${list_views[index_view]}${marker_spc}${marker_hnt}${marker_spc}${file_render} ]"
 
 	# studworx renders an opaque background unless asked for transparency
 
@@ -2046,7 +2046,7 @@ l2cu_studworx () {
 		x86_64)		architecture="amd64"	;;
 		aarch64)	architecture="arm64"	;;
 		*)
-			frobulator.err "Unsupported architecture" "[ studworx // $(uname -m) ]"
+			frobulator.err "Unsupported architecture" "[ studworx${marker_spc}${marker_hnt}${marker_spc}$(uname -m) ]"
 
 			return 1
 		;;
@@ -2063,7 +2063,7 @@ l2cu_studworx () {
 
 	if [ -z "${url_package}" ]
 	then
-		frobulator.err "Release not found" "[ studworx // ${extension_package} ]"
+		frobulator.err "Release not found" "[ studworx${marker_spc}${marker_hnt}${marker_spc}${extension_package} ]"
 
 		return 1
 	fi
@@ -2398,7 +2398,7 @@ then
 			do
 				l2cu_render "${index_view}"
 
-				frobulator.fail "Render failure" "[ '${file_model}' // view ${list_views[index_view]} ]"
+				frobulator.fail "Render failure" "[ '${file_model}'${marker_spc}${marker_hnt}${marker_spc}view ${list_views[index_view]} ]"
 			done
 
 			# single view renders renamed to designated splash images
