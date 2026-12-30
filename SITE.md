@@ -4,9 +4,9 @@ Every section of [l2cu.app](https://l2cu.app). `tools/l2cu-site` builds the page
 
 ## Overview
 
-[//]: # (overview | orange | OVERVIEW // ONE COMMAND FOR A FOLDER OF MODELS)
+[//]: # (overview | orange | OVERVIEW // ONE COMMAND FOR A DIRECTORY OF MODELS)
 
-L²CU grew out of scripts written to manage LDraw models in bulk, the work an editor makes you do one model at a time. It runs over a whole folder: rendering, exporting, documenting and editing every model in it.
+L²CU grew out of scripts written to manage LDraw models in bulk, the work an editor makes you do one model at a time. It runs over a whole directory: rendering, exporting, documenting and editing every model in it.
 
 - **Render.** Eight views around every model, or one view as flat, wireframe, overlay, social card or thumbnail, through StudWorx.
 - **Export.** Collada, 3D Studio, Wavefront, a parts list or an optimized Blender file, with collada or kmz reduced to its visible surface.
@@ -30,7 +30,7 @@ curl -s -L -o l2cu https://raw.githubusercontent.com/nathaneltitane/l2cu/main/l2
 bash l2cu --help
 ```
 
-1. **Get the script.** L²CU is one bash file: download it anywhere, or keep it in `~/.local/bin` to run it from any folder.
+1. **Get the script.** L²CU is one bash file: download it anywhere, or keep it in `~/.local/bin` to run it from any directory.
 2. **Run it.** On start it loads Frobulator, its scripting library, from `get.frbltr.app` and keeps it up to date.
 3. **Install what is missing.** Requirements are checked on each run. Missing ones are offered for install, and root is asked for only then. StudWorx is installed from its latest release package, deb or rpm, for amd64 or arm64.
 
@@ -57,7 +57,7 @@ Without a directory or a file extension, L²CU asks for them. The defaults are t
 
 [//]: # (render | yellow | RENDER // PRESET VIEWS OF EVERY MODEL)
 
-High definition renders of every model, through StudWorx, saved in a renders folder next to each model.
+High definition renders of every model, through StudWorx, saved in a renders directory next to each model.
 
 [//]: # (table wrap)
 | Option | Output | Saved under |
@@ -110,7 +110,7 @@ Every model exported to a standard 3D format through StudWorx, and Blender for b
 | `wavefront` | Wavefront | `obj` + `mtl` |
 | `blender` | Wavefront joined, smoothed and cleaned up in Blender | `obj` › `blend` |
 
-The surface option applies to collada exports. Exports are saved in an exports folder next to each model, and files above 25 MB are flagged for their loading times.
+The surface option applies to collada exports. Exports are saved in an exports directory next to each model, and files above 25 MB are flagged for their loading times.
 
 ```
 bash l2cu --file mpd --export collada --directory ~/models
@@ -203,7 +203,7 @@ The parts.lst index for legacy editors, the script that started L²CU.
 | `description` | Part description - the default |
 | `number` | Part number |
 
-The list replaces the mklist utility packaged with the LDraw library: it indexes every part under the parts folder of the LDraw directory. Moved parts are skipped, and parts with descriptions starting with _ or ~ are listed last.
+The list replaces the mklist utility packaged with the LDraw library: it indexes every part under the parts directory of the LDraw directory. Moved parts are skipped, and parts with descriptions starting with _ or ~ are listed last.
 
 It serves editors that read the old text index to load their parts, such as MLCAD under Wine. Modern editors build their own index and do not need it.
 
@@ -229,5 +229,5 @@ L²CU installs nothing but itself, so removing it removes its copies.
 bash l2cu --uninstall
 ```
 
-Every copy of l2cu found on the path is removed. Copies in folders that need the superuser are listed with the command that removes them.
+Every copy of l2cu found on the path is removed. Copies in directories that need the superuser are listed with the command that removes them.
 

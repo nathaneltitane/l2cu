@@ -219,7 +219,7 @@ Options:
 			</div>
 
 			<div class="landing-foot">
-				<p class="landing-introduction">L²CU is the LDraw Linux command line utility: one shell script that renders, exports, documents and bulk edits every LDraw model in a folder, with StudWorx doing the rendering and exporting.</p>
+				<p class="landing-introduction">L²CU is the LDraw Linux command line utility: one shell script that renders, exports, documents and bulk edits every LDraw model in a directory, with StudWorx doing the rendering and exporting.</p>
 				<p class="landing-introduction">It works on the plain text of ldr, mpd and dat files, so color, part and step changes that would take hours in an editor run in one command.</p>
 
 				<div class="buttons">
@@ -235,10 +235,10 @@ Options:
 		<section id="overview" class="section reveal">
 			<header class="section-head">
 				<span class="icon big logo-button-orange" aria-hidden="true"></span>
-				<h2 class="section-title">OVERVIEW // ONE COMMAND FOR A FOLDER OF MODELS</h2>
+				<h2 class="section-title">OVERVIEW // ONE COMMAND FOR A DIRECTORY OF MODELS</h2>
 			</header>
 
-			<p class="lead">L²CU grew out of scripts written to manage LDraw models in bulk, the work an editor makes you do one model at a time. It runs over a whole folder: rendering, exporting, documenting and editing every model in it.</p>
+			<p class="lead">L²CU grew out of scripts written to manage LDraw models in bulk, the work an editor makes you do one model at a time. It runs over a whole directory: rendering, exporting, documenting and editing every model in it.</p>
 
 			<ul class="points">
 				<li class="point"><b class="point-strong"><a class="section-link" href="#export">Export</a>.</b> Collada, 3D Studio, Wavefront, a parts list or an optimized Blender file, with collada or kmz reduced to its visible surface.</li>
@@ -272,7 +272,7 @@ Options:
 bash l2cu --help</code></pre>
 
 			<ol class="steps">
-				<li class="step"><b class="step-strong">Get the script.</b> L²CU is one bash file: download it anywhere, or keep it in <code class="step-code">~/.local/bin</code> to run it from any folder.</li>
+				<li class="step"><b class="step-strong">Get the script.</b> L²CU is one bash file: download it anywhere, or keep it in <code class="step-code">~/.local/bin</code> to run it from any directory.</li>
 				<li class="step"><b class="step-strong">Run it.</b> On start it loads Frobulator, its scripting library, from <code class="step-code">get.frbltr.app</code> and keeps it up to date.</li>
 				<li class="step"><b class="step-strong">Install what is missing.</b> Requirements are checked on each run. Missing ones are offered for install, and root is asked for only then. StudWorx is installed from its latest release package, deb or rpm, for amd64 or arm64.</li>
 			</ol>
@@ -308,7 +308,7 @@ bash l2cu --file mpd --modify step --directory ~/models/work-in-progress</code><
 				<h2 class="section-title">RENDER // PRESET VIEWS OF EVERY MODEL</h2>
 			</header>
 
-			<p class="lead">High definition renders of every model, through StudWorx, saved in a renders folder next to each model.</p>
+			<p class="lead">High definition renders of every model, through StudWorx, saved in a renders directory next to each model.</p>
 
 			<div class="table wrap">
 				<table class="table-grid">
@@ -451,7 +451,7 @@ bash l2cu --file mpd --modify step --directory ~/models/work-in-progress</code><
 				</table>
 			</div>
 
-			<p class="section-paragraph">The surface option applies to collada exports. Exports are saved in an exports folder next to each model, and files above 25 MB are flagged for their loading times.</p>
+			<p class="section-paragraph">The surface option applies to collada exports. Exports are saved in an exports directory next to each model, and files above 25 MB are flagged for their loading times.</p>
 
 			<pre class="code-block"><code class="code-block-code">bash l2cu --file mpd --export collada --directory ~/models
 bash l2cu --file mpd --export kmz --directory ~/models</code></pre>
@@ -616,7 +616,7 @@ bash l2cu --file mpd --modify lint --overwrite --directory ~/models</code></pre>
 				</table>
 			</div>
 
-			<p class="section-paragraph">The list replaces the mklist utility packaged with the LDraw library: it indexes every part under the parts folder of the LDraw directory. Moved parts are skipped, and parts with descriptions starting with _ or ~ are listed last.</p>
+			<p class="section-paragraph">The list replaces the mklist utility packaged with the LDraw library: it indexes every part under the parts directory of the LDraw directory. Moved parts are skipped, and parts with descriptions starting with _ or ~ are listed last.</p>
 			<p class="section-paragraph">It serves editors that read the old text index to load their parts, such as MLCAD under Wine. Modern editors build their own index and do not need it.</p>
 			<pre class="code-block"><code class="code-block-code">bash l2cu --list number --directory ~/ldraw</code></pre>
 		</section>
@@ -703,7 +703,7 @@ bash l2cu --file mpd --modify lint --overwrite --directory ~/models</code></pre>
 
 			<p class="lead">L²CU installs nothing but itself, so removing it removes its copies.</p>
 			<pre class="code-block"><code class="code-block-code">bash l2cu --uninstall</code></pre>
-			<p class="section-paragraph">Every copy of l2cu found on the path is removed. Copies in folders that need the superuser are listed with the command that removes them.</p>
+			<p class="section-paragraph">Every copy of l2cu found on the path is removed. Copies in directories that need the superuser are listed with the command that removes them.</p>
 		</section>
 
 		<div class="copyright reveal">
